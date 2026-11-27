@@ -45,10 +45,10 @@ export const experienceData: ExperienceItem[] = [
     type: 'work',
     title: 'Software Engineer',
     organization: 'Tech Strongbox',
-    period: 'Apr 2025 – Present',
+    period: 'Jun 2023 – Present',
     location: 'Remote',
     summary:
-      'Product engineer on a small team building rental and property software for Malaysia, across web, mobile and our own AI tooling.',
+      'Joined in June 2023 on e-commerce and websites for brand clients, including luxury beauty storefronts in Malaysia and Singapore. Since 2025, a product engineer on our own rental and property software, across web, mobile and AI tooling.',
     highlights: [
       {
         name: 'Dourr',
@@ -57,9 +57,9 @@ export const experienceData: ExperienceItem[] = [
         href: 'https://dourr.com',
       },
       {
-        name: 'Autorentic tenant app',
+        name: 'Autorentic mobile app',
         status: 'review',
-        text: 'Built the tenant UI in Flutter in two weeks: 28 screens, bills and multi-bill payment, in-app tenancy signing, English and Bahasa Melayu.',
+        text: 'Built the iOS and Android app UI in Flutter in two weeks: 28 screens, bills and multi-bill payment, in-app tenancy signing, English and Bahasa Melayu.',
       },
       {
         name: 'AI UX-audit pipeline',
@@ -76,6 +76,10 @@ export const experienceData: ExperienceItem[] = [
         status: 'live',
         text: 'Consolidated monthly invoices, invoice validation, agency tax IDs with an audit trail, landlord ticket access and a design-system rebuild.',
         href: 'https://autorentic.com',
+      },
+      {
+        name: 'Luxury e-commerce, Malaysia & Singapore',
+        text: 'Ran the Shopify storefronts of an international luxury beauty brand (under NDA) in two countries from 2023 to 2025: product launches of up to 19 SKUs, discovery and campaign pages and homepage refreshes, to client review and launch dates.',
       },
     ],
     tags: ['Laravel', 'Next.js', 'React', 'Flutter', 'Claude Code', 'PostHog', 'Playwright'],
@@ -128,7 +132,7 @@ export const experienceData: ExperienceItem[] = [
     type: 'education',
     title: 'Software Engineering, Self-Directed',
     organization: 'Production work, not tutorials',
-    period: '2024 – Present',
+    period: '2023 – Present',
     summary: 'Learned on real codebases with real users: code review, CI, end-to-end tests and production deploys from the first month.',
   },
 ]

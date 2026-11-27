@@ -84,7 +84,7 @@ export interface StackProduct {
 export const stackInProduction: StackProduct[] = [
   { project: 'Dourr', short: 'Dourr', status: 'live', skills: ['Next.js', 'React', 'TypeScript', 'Tailwind', 'Laravel', 'PHP', 'MySQL', 'Playwright', 'PostHog'] },
   { project: 'Autorentic', short: 'Autorentic', status: 'live', skills: ['Laravel', 'PHP', 'React', 'Refine', 'TypeScript', 'MariaDB', 'Billing & invoicing'] },
-  { project: 'Autorentic tenant app', short: 'Tenant app', status: 'review', skills: ['Flutter', 'Dart', 'Riverpod'] },
+  { project: 'Autorentic mobile app', short: 'Mobile app', status: 'review', skills: ['Flutter', 'Dart', 'Riverpod'] },
   { project: 'AI UX-audit pipeline', short: 'AI UX audit', status: 'internal', skills: ['Claude Code', 'MCP servers', 'Playwright', 'PostHog', 'Node.js'] },
   { project: 'Loupe', short: 'Loupe', status: 'internal', skills: ['Laravel', 'Filament', 'PHP', 'PHPUnit'] },
   { project: 'Workshop Manager', short: 'Workshop', status: 'live', skills: ['Laravel', 'PHP', 'MySQL', 'Billing & invoicing'] },

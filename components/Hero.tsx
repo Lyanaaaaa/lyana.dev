@@ -213,7 +213,7 @@ export default function Hero() {
           </h2>
 
           <p className="lead mx-auto mt-7 max-w-[560px] animate-fade-in-up delay-400 md:mx-0">
-            Full-stack engineer on web and mobile. I co-built Dourr, a live rental marketplace, built the Autorentic tenant app in
+            Full-stack engineer on web and mobile since 2023. I co-built Dourr, a live rental marketplace, built the Autorentic mobile app in
             Flutter, and run AI agents that audit our own product and check every finding before we act on it.
           </p>
 

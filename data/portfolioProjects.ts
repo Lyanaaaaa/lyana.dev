@@ -44,9 +44,9 @@ export const portfolioProjects: PortfolioProject[] = [
     id: 'autorentic-tenant-app',
     group: 'product',
     featured: true,
-    title: 'Autorentic Tenant App: Flutter, iOS & Android',
+    title: 'Autorentic Mobile App: Flutter, iOS & Android',
     description:
-      'Tenants pay bills, sign their tenancy and raise requests from their phone. I built the tenant UI in two weeks: 28 screens, English and Bahasa Melayu, and a motion system. In store review.',
+      'Tenants pay bills, sign their tenancy and raise requests from their phone. I built the app UI in two weeks: 28 screens, English and Bahasa Melayu, and a motion system. In store review.',
     kicker: 'iOS · Android',
     tech: ['Flutter', 'Dart', 'Riverpod', 'go_router', 'Firebase', 'PostHog'],
     tags: ['Flutter', 'Mobile', 'Bilingual'],

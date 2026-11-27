@@ -11,7 +11,7 @@ import { profile } from '@/data/profile'
 const facts = [
   { icon: GraduationCap, title: 'B.Eng Chemical Engineering', sub: 'Universiti Putra Malaysia' },
   { icon: MapPin, title: profile.location, sub: 'Based in · works remote' },
-  { icon: Briefcase, title: 'Software Engineer', sub: 'Tech Strongbox · Apr 2025 – now' },
+  { icon: Briefcase, title: 'Software Engineer', sub: 'Tech Strongbox · Jun 2023 – now' },
 ]
 
 const enjoys = [
