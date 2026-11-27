@@ -2,6 +2,17 @@
 
 Notable changes to lyana.dev, newest first. Grouped by release date.
 
+## [2026-11-27] Site and resume match the client CV; hero video on iPhone; resume QR code
+
+### Content
+- Dourr: "co-built from day one" now also says I led the first release (Feb to May 2026, about three in four commits), checked against the repo history.
+- Workshop Management System dates corrected to Sep 2025 – Aug 2026.
+- New experience entry: Sole Developer, Alpha Engineer Pro (Mar 2026 – Jul 2026).
+- Resume: QR code to the site in the header (also a clickable link), with the URL under it for printed copies.
+
+### Fixes
+- Hero video stayed on its first frame on iPhones in Low Power Mode, which blocks autoplay. It now starts on the visitor's first tap or key press, and resumes when the tab comes back into view.
+
 ## [2026-11-16] Portfolio revamp: trust-first content and a calmer UI
 
 ### Content

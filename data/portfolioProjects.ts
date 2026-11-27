@@ -34,7 +34,7 @@ export const portfolioProjects: PortfolioProject[] = [
     featured: true,
     title: 'Dourr: Rental Marketplace',
     description:
-      'Live rental marketplace for Malaysia, co-built from day one. I own listings, accounts, inquiries with WhatsApp handoff and the Trust Score. Covered by 161 PHPUnit and 50 Playwright test files.',
+      'Live rental marketplace for Malaysia, co-built from day one. I led the first release (about three in four commits) and own listings, accounts, inquiries with WhatsApp handoff and the Trust Score. Covered by 161 PHPUnit and 50 Playwright test files.',
     tech: ['Next.js', 'React', 'TypeScript', 'Laravel', 'MySQL', 'Playwright', 'PostHog'],
     image: '/resources/Dourr-rental-marketplace-dashboard.jpg',
     tags: ['Next.js', 'Laravel', 'Live'],

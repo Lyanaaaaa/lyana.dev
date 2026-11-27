@@ -62,10 +62,29 @@ function HeroMedia() {
     const v = videoRef.current
     if (!v) return
     const mq = window.matchMedia('(prefers-reduced-motion: reduce)')
-    const apply = () => (mq.matches ? v.pause() : void v.play().catch(() => {}))
+    // iOS Low Power Mode (and some data savers) refuse play() until the visitor touches the page,
+    // which would leave the poster frozen for good. Retry on the first tap or key press instead.
+    const gestures = ['pointerup', 'touchend', 'keydown'] as const
+    const removeGestures = () => gestures.forEach((e) => window.removeEventListener(e, onGesture))
+    const onGesture = () => {
+      removeGestures()
+      if (!mq.matches) void v.play().catch(() => {})
+    }
+    const play = () =>
+      v.play().catch(() => gestures.forEach((e) => window.addEventListener(e, onGesture, { passive: true })))
+    const apply = () => (mq.matches ? v.pause() : void play())
+    // iOS pauses video in a background tab and does not always resume it.
+    const onVisible = () => {
+      if (document.visibilityState === 'visible') apply()
+    }
     apply()
     mq.addEventListener('change', apply)
-    return () => mq.removeEventListener('change', apply)
+    document.addEventListener('visibilitychange', onVisible)
+    return () => {
+      removeGestures()
+      mq.removeEventListener('change', apply)
+      document.removeEventListener('visibilitychange', onVisible)
+    }
   }, [])
 
   return (

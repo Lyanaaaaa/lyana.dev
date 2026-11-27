@@ -53,7 +53,7 @@ export const experienceData: ExperienceItem[] = [
       {
         name: 'Dourr',
         status: 'live',
-        text: 'Co-built the rental marketplace from day one. Main frontend author; I own listings, accounts, inquiries with WhatsApp handoff and the Trust Score.',
+        text: 'Co-built the rental marketplace from day one and led the first release (Feb to May 2026, about three in four commits). Main frontend author; I own listings, accounts, inquiries with WhatsApp handoff and the Trust Score.',
         href: 'https://dourr.com',
       },
       {
@@ -84,11 +84,21 @@ export const experienceData: ExperienceItem[] = [
     type: 'work',
     title: 'Backend Developer, Part-Time',
     organization: 'Workshop Management System',
-    period: '2025 – Jan 2026',
+    period: 'Sep 2025 – Aug 2026',
     location: 'Remote',
     summary:
       'Took the first production release from empty repo to live in 6 days (schema, CRUD APIs, admin dashboard, payments), then maintained it with reporting dashboards and role-based permissions that keep each user inside their own data.',
     tags: ['Laravel', 'PHP', 'MySQL', 'Blade'],
+  },
+  {
+    type: 'work',
+    title: 'Sole Developer',
+    organization: 'Alpha Engineer Pro',
+    period: 'Mar 2026 – Jul 2026',
+    location: 'Remote',
+    summary:
+      'Engineering product and parametric calculation platform with quality-control workflows, built alone end to end, with PHPUnit tests and Docker deployment.',
+    tags: ['Laravel 12', 'Next.js 15', 'PostgreSQL', 'Docker'],
   },
   {
     type: 'work',
