@@ -10,6 +10,7 @@ Notable changes to lyana.dev, newest first. Grouped by release date.
 - New experience entry: Sole Developer, Alpha Engineer Pro (Mar 2026 – Jul 2026).
 - "Autorentic tenant app" renamed "Autorentic mobile app" (iOS and Android) everywhere: hero, metadata, experience, projects, skills and resume.
 - Tech Strongbox start corrected to Jun 2023 (was Apr 2025) on the site, About card and resume. New Experience tile and resume line for 2023 to 2025 e-commerce work: Shopify storefronts for an international luxury beauty brand in Malaysia and Singapore, kept unnamed under NDA. Hero says "since 2023"; self-directed study dated 2023.
+- One opener everywhere: "Full-stack engineer since 2023: started on e-commerce for international beauty brands" in the hero, About, page metadata and resume.
 - Resume: QR code to the site in the header (also a clickable link), with the URL under it for printed copies.
 
 ### Fixes

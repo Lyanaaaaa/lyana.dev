@@ -11,13 +11,13 @@ const mono = JetBrains_Mono({ subsets: ['latin'], variable: '--font-mono', weigh
 export const metadata: Metadata = {
   title: 'Lyana Aqilah - Software Engineer',
   description:
-    'Full-stack engineer in Malaysia. Co-built the Dourr rental marketplace, built the Autorentic mobile app for iOS and Android in Flutter, and runs AI agent pipelines that audit and verify product UX.',
+    'Full-stack engineer in Malaysia since 2023: started on e-commerce for international beauty brands, then co-built the Dourr rental marketplace, built the Autorentic mobile app for iOS and Android in Flutter, and runs AI agent pipelines that audit and verify product UX.',
   keywords: ['software engineer', 'full-stack developer', 'Laravel', 'Next.js', 'Flutter', 'AI agents', 'Claude Code', 'Malaysia'],
   authors: [{ name: 'Lyana Aqilah' }],
   openGraph: {
     title: 'Lyana Aqilah - Software Engineer',
     description:
-      'Full-stack engineer on web and mobile. Live products, a bilingual Flutter app, and AI agents that audit and verify UX.',
+      'Full-stack engineer since 2023: started on e-commerce for international beauty brands, now shipping live products, a bilingual Flutter app and AI agents that audit and verify UX.',
     type: 'website',
   },
 }

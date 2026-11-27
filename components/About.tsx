@@ -55,7 +55,7 @@ export default function About() {
             </h2>
             {/* Lead with the job; the degree is the reason for the rigour, not the headline */}
             <p className="lead mx-auto mt-7 max-w-[600px] animate-fade-in-up delay-200 md:mx-0">
-              I&apos;m Lyana, a full-stack engineer at Tech Strongbox. I build rental and property software on web and mobile, from the
+              I&apos;m Lyana, a full-stack engineer at Tech Strongbox since 2023. I started on e-commerce for international beauty brands, and now build rental and property software on web and mobile, from the
               database schema to the screen a tenant pays from.
             </p>
             <p className="lead mx-auto mt-4 max-w-[600px] animate-fade-in-up delay-300 md:mx-0">
